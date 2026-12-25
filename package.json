@@ -1,0 +1,10 @@
+{
+  "name": "nutricontrol",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Registro de suplementos fornecidos a lotes de gado e cálculo do consumo estimado. Funciona sem internet.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

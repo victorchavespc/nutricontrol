@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Backups têm dados reais da fazenda: nunca enviar ao repositório (que é público).
+nutricontrol-backup-*.json
